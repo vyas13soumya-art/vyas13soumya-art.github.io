@@ -135,5 +135,48 @@ footer {
     color: #65727d;
 }
 
+/* Improved spacing and alignment */
+
+header {
+    padding-left: 12%;
+    padding-right: 12%;
+}
+
+.hero {
+    padding-left: 18%;
+    padding-right: 12%;
+}
+
+.about {
+    padding-left: 18%;
+    padding-right: 12%;
+}
+
+footer {
+    padding-left: 12%;
+    padding-right: 12%;
+}
+
+/* Mobile-friendly spacing */
+
+@media (max-width: 768px) {
+    header,
+    footer {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero,
+    .about {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+
 
 
