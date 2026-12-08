@@ -111,4 +111,29 @@ footer {
     color: #65727d;
 }
 
+.about {
+    padding: 80px 10%;
+    background-color: #ffffff;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin: 15px 0 25px;
+}
+
+.about p {
+    max-width: 800px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #52616b;
+    margin-bottom: 18px;
+}
+
+.about .section-label {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #65727d;
+}
+
+
 
