@@ -177,6 +177,45 @@ footer {
     }
 }
 
+/* Final alignment adjustments */
+
+.hero {
+    padding-left: 18%;
+    padding-right: 12%;
+}
+
+.about {
+    padding: 90px 12% 90px 18%;
+    background-color: #ffffff;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin: 15px 0 25px;
+}
+
+.about p {
+    max-width: 800px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #52616b;
+    margin-bottom: 18px;
+}
+
+footer {
+    padding-left: 12%;
+    padding-right: 12%;
+}
+
+@media (max-width: 768px) {
+    .hero,
+    .about {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+}
+
+
 
 
 
