@@ -240,6 +240,82 @@ footer {
     }
 }
 
+/* JCB Professional Experience Section */
+
+.experience {
+    padding: 75px 12% 85px 18%;
+    background-color: #ffffff;
+}
+
+.experience .section-label {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #9a741c;
+    margin-bottom: 15px;
+}
+
+.experience h2 {
+    font-size: 38px;
+    color: #172b3a;
+    margin-bottom: 10px;
+}
+
+.experience h3 {
+    color: #172b3a;
+}
+
+.experience-meta {
+    color: #65727d;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.experience-intro {
+    max-width: 800px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #52616b;
+    margin-bottom: 35px;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.experience-card {
+    padding: 28px;
+    background-color: #f5f7f9;
+    border: 1px solid #e5e9ed;
+    border-radius: 8px;
+}
+
+.experience-card h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.experience-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #52616b;
+}
+
+@media (max-width: 768px) {
+    .experience {
+        padding: 55px 8%;
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience h2 {
+        font-size: 30px;
+    }
+}
+
 
 
 
