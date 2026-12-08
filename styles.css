@@ -215,6 +215,32 @@ footer {
     }
 }
 
+/* Reduce excessive gap between homepage sections */
+
+.hero {
+    min-height: auto;
+    padding-top: 75px;
+    padding-bottom: 45px;
+}
+
+.about {
+    padding-top: 45px;
+    padding-bottom: 75px;
+}
+
+/* Keep mobile spacing comfortable */
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 55px;
+        padding-bottom: 35px;
+    }
+
+    .about {
+        padding-top: 35px;
+        padding-bottom: 55px;
+    }
+}
+
 
 
 
