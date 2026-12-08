@@ -82,13 +82,12 @@ header {
 }
 
 .hero {
-    min-height: 65vh;
-    padding: 100px 10%;
+    min-height: auto;
+    padding: 65px 18% 30px;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
-
 .hero h1 {
     font-size: 48px;
     margin: 15px 0;
@@ -112,7 +111,7 @@ footer {
 }
 
 .about {
-    padding: 80px 10%;
+    padding: 35px 12% 70px 18%;
     background-color: #ffffff;
 }
 
