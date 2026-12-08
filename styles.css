@@ -34,3 +34,42 @@ section {
 button {
     cursor: pointer;
 }
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e5e8;
+}
+
+.hero {
+    min-height: 65vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h3 {
+    font-size: 23px;
+    max-width: 650px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #65727d;
+}
+
+footer {
+    padding: 25px 8%;
+    border-top: 1px solid #e0e5e8;
+    color: #65727d;
+}
+
