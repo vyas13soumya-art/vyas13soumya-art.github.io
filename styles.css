@@ -357,6 +357,98 @@ footer {
     }
 }
 
+/* Selected Work - Consistent Portfolio Layout */
+
+.selected-work {
+    width: 100%;
+    padding: 75px 0;
+    background-color: #f5f7f9;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.selected-work > * {
+    width: 64%;
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.selected-work .section-label {
+    color: #9a741c;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.selected-work h2 {
+    font-size: 36px;
+    color: #172b3a;
+    margin-bottom: 18px;
+}
+
+.work-intro {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #52616b;
+    margin-bottom: 35px;
+}
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.work-card {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5e9ed;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.work-card span {
+    color: #9a741c;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.work-card h3 {
+    font-size: 20px;
+    color: #172b3a;
+    margin: 16px 0;
+}
+
+.work-card p {
+    color: #52616b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.work-card small {
+    color: #8a7445;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .selected-work > * {
+        width: 84%;
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .selected-work h2 {
+        font-size: 29px;
+    }
+}
+
 
 
 
